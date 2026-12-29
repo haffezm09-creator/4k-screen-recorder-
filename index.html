@@ -1,0 +1,69 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#06130e">
+  <meta name="description" content="Capture every moment with 4K Screen Recorder. Explore recording features and join the community.">
+  <title>4K Screen Recorder — Capture Every Moment</title>
+  <link rel="icon" href="favicon.svg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+  <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+  <script src="config.js"></script>
+  <script defer src="app.js"></script>
+</head>
+<body>
+  <div class="ambient ambient-one" aria-hidden="true"></div>
+  <div class="ambient ambient-two" aria-hidden="true"></div>
+  <header class="site-header">
+    <a class="brand" href="#home" aria-label="4K Screen Recorder home"><span class="brand-mark">4K</span><span>SCREEN<span class="brand-light">RECORDER</span></span></a>
+    <nav aria-label="Main navigation"><a href="#features">Features</a><a href="#privacy">Privacy</a><a href="#community">Community</a></nav>
+    <a class="header-cta" href="#community">Join community <span aria-hidden="true">↗</span></a>
+  </header>
+
+  <main id="home">
+    <section class="hero">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="live-dot"></span> YOUR MOMENTS. YOUR QUALITY.</div>
+        <h1>Every frame.<br><span>More clarity.</span></h1>
+        <p class="hero-description">Capture gameplay, tutorials and the moments worth keeping. A clean recording experience built around quality and control.</p>
+        <div class="hero-actions"><a class="button-primary" href="#features">Explore features <span aria-hidden="true">→</span></a><a class="text-link" href="#community">Talk to the community <span aria-hidden="true">↗</span></a></div>
+        <div class="hero-note"><span class="note-icon">✓</span> No watermark on your recordings</div>
+      </div>
+      <div class="visual-wrap" aria-label="Decorative 4K recording visual">
+        <div class="visual-glow"></div>
+        <div class="camera-card"><div class="camera-top"><span class="recording"><i></i> REC</span><span>ULTRA HD</span></div><div class="lens"><div class="lens-core"><span>4K</span><small>RECORD</small></div></div><div class="camera-bottom"><span>CAPTURE THE MOMENT</span><span class="signal-bars"><i></i><i></i><i></i><i></i></span></div></div>
+        <div class="float-tag tag-top"><b>4K</b><span>DETAIL</span></div><div class="float-tag tag-bottom"><b>120</b><span>FPS*</span></div>
+        <p class="visual-disclaimer">*Where supported by your device hardware.</p>
+      </div>
+    </section>
+
+    <section class="feature-section" id="features">
+      <div class="section-heading"><div><div class="eyebrow">MADE FOR YOUR MOMENTS</div><h2>Quality meets <span>simplicity.</span></h2></div><p>Useful recording tools, straightforward controls and a smooth experience without the clutter.</p></div>
+      <div class="feature-grid">
+        <article class="feature-card"><div class="feature-icon">◈</div><h3>High-resolution capture</h3><p>Explore crisp recording options, including 4K where your device supports it.</p><span class="card-index">01 / QUALITY</span></article>
+        <article class="feature-card"><div class="feature-icon">◷</div><h3>Smooth frame rates</h3><p>Choose supported frame-rate settings for gameplay, walkthroughs and more.</p><span class="card-index">02 / SMOOTHNESS</span></article>
+        <article class="feature-card"><div class="feature-icon">⌁</div><h3>Audio your way</h3><p>Choose from available audio options to suit the recording you want to make.</p><span class="card-index">03 / CONTROL</span></article>
+        <article class="feature-card"><div class="feature-icon">▣</div><h3>Clean recordings</h3><p>Keep your saved recordings clean, with no watermark added to your video.</p><span class="card-index">04 / CLEAN OUTPUT</span></article>
+      </div>
+    </section>
+
+    <section class="privacy-section" id="privacy"><div class="privacy-symbol">⌑</div><div><div class="eyebrow">YOUR CONTENT, YOUR CONTROL</div><h2>Privacy comes <span>first.</span></h2><p>Recordings are personal. Review the permissions you grant, use the app's recording controls, and only share content when you choose. Device capabilities and Android restrictions may affect available recording options.</p></div><div class="privacy-points"><span>✓ Clear permission prompts</span><span>✓ Recording under your control</span><span>✓ Hardware-aware capabilities</span></div></section>
+
+    <section class="community-section" id="community">
+      <div class="section-heading community-heading"><div><div class="eyebrow"><span class="live-dot"></span> THE COMMUNITY SPACE</div><h2>Let's talk <span>recording.</span></h2></div><p>Share feedback, ask questions and connect with other 4K Screen Recorder visitors.</p></div>
+      <div class="chat-shell">
+        <div class="chat-topbar"><div class="chat-title"><span class="chat-orb">✳</span><div><h3>Public community chat</h3><p>One shared conversation for everyone</p></div></div><span class="online-label"><i></i> COMMUNITY</span></div>
+        <div id="status" class="status-line" role="status" aria-live="polite">Connecting to community…</div>
+        <div id="messages" class="messages" aria-live="polite" aria-label="Community messages"><div class="chat-loading"><span class="spinner"></span> Loading messages…</div></div>
+        <form id="chatForm" class="message-form"><label class="field-label" for="displayName">YOUR NAME</label><input id="displayName" name="displayName" maxlength="40" autocomplete="nickname" placeholder="Enter your name" required><label class="field-label" for="messageInput">YOUR MESSAGE</label><textarea id="messageInput" name="message" maxlength="1000" rows="3" placeholder="Write something helpful…" required></textarea><div class="composer-bottom"><span class="input-hint">Be kind. Keep it respectful.</span><button id="sendButton" class="button-primary send-button" type="submit">Send message <span aria-hidden="true">→</span></button></div></form>
+      </div>
+      <div class="admin-panel"><div class="admin-heading"><div class="admin-crown">♛</div><div><h3>Administrator access</h3><p>Authorized administrators can post official updates.</p></div></div><form id="adminForm" class="admin-form"><input id="adminEmail" type="email" autocomplete="username" placeholder="Admin email" aria-label="Admin email" required><input id="adminPassword" type="password" autocomplete="current-password" placeholder="Password" aria-label="Admin password" required><button id="adminSignIn" class="button-secondary" type="submit">Sign in</button><button id="signOut" class="button-secondary signout-button" type="button" hidden>Sign out</button></form><p id="adminStatus" class="admin-status" role="status" aria-live="polite">Not signed in</p></div>
+    </section>
+  </main>
+  <footer class="site-footer"><a class="brand footer-brand" href="#home"><span class="brand-mark">4K</span><span>SCREEN<span class="brand-light">RECORDER</span></span></a><p>Capture what matters. Keep it clear.</p><span class="copyright">© <span id="year">2026</span> 4K Screen Recorder. All rights reserved.</span></footer>
+</body>
+</html>
