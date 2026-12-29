@@ -1,9 +1,0 @@
-4K SCREEN RECORDER WEBSITE — REPLACEMENT FILES
-
-1) Open config.js and replace PASTE_YOUR_CURRENT_SB_PUBLISHABLE_KEY_HERE with the current sb_publishable_... key from the SAME Supabase project.
-2) Do not use service_role or secret keys in this public website.
-3) Delete/replace the old website files in your GitHub Pages repository with ALL files in this folder.
-4) Run supabase_setup.sql in Supabase SQL Editor. If your messages table already exists, review its columns before running; CREATE TABLE IF NOT EXISTS will not add missing columns.
-5) Commit and wait for GitHub Pages to redeploy, then refresh the website.
-
-If sign-in still says Invalid API key, verify the project URL and publishable key belong to the same Supabase project. This package intentionally leaves the key placeholder empty so you can paste the current valid key into config.js.
